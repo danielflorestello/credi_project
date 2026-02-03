@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Home | Recupera SOS</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+     <header>
+          <nav>
+               <div class="logo">Recupera<span>SOS</span></div>
+               <ul>
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="about.html">Quiénes somos</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+               </ul>
+          </nav>
+     </header>
+
+     <main>
+          <section class="hero">
+               <div class="hero-content">
+                    <h1>Dinero rápido para lo que necesites</h1>
+                    <p>Sin filas, sin complicaciones. Recibe tu préstamo en menos de 24 horas.</p>
+               </div>
+
+               <div class="calculator-card">
+                    <h3>Simula tu préstamo</h3>
+                    <div class="input-group">
+                         <label>Monto a solicitar</label>
+                         <input type="range" min="100" max="5000" value="1000" id="montoRange">
+                         <div class="value">S/<span id="montoValue"> 1000</span></div>
+                    </div>
+
+                    <div class="input-group">
+                         <label>Plazo (meses)</label>
+                         <select>
+                              <option value="3">3 meses</option>
+                              <option value="6">6 meses</option>
+                              <option value="12">12 meses</option>
+                         </select>
+                    </div>
+
+                    <div class="result">
+                         <p>Cuota mensual estimada:</p>
+                         <h2 id="cuota">S/ 350.00</h2>
+                    </div>
+
+                    <button class="btn-main">¡Solicitar ahora!</button>
+               </div>
+          </section>
+
+          <section class="section-info bg-light">
+               <h2>¿Por qué elegir RecuperaSOS?</h2>
+               <div class="obj-grid">
+                    <div class="obj-item">
+                         <i class="fas fa-bolt" style="color: var(--primary); font-size: 2rem;"></i>
+                         <h4>Aprobación Real</h4>
+                         <p>Respuesta inmediata a tu solicitud en menos de 15 minutos.</p>
+                    </div>
+                    <div class="obj-item">
+                         <i class="fas fa-shield-alt" style="color: var(--primary); font-size: 2rem;"></i>
+                         <h4>100% Seguro</h4>
+                         <p>Tus datos están protegidos con encriptación de grado bancario.</p>
+                    </div>
+                    <div class="obj-item">
+                         <i class="fas fa-percentage" style="color: var(--primary); font-size: 2rem;"></i>
+                         <h4>Tasa Justa</h4>
+                         <p>Intereses competitivos y sin comisiones ocultas por apertura.</p>
+                    </div>
+               </div>
+          </section>
+
+          <section class="section-info">
+               <h2>Obtén tu dinero en 3 pasos</h2>
+               <div class="grid-container">
+                    <div class="info-card">
+                         <ul class="icon-list">
+                              <li><span>1</span> <strong>Simula tu crédito:</strong> Elige el monto y el plazo que mejor
+                                   se acomode a ti.</li>
+                              <li><span>2</span> <strong>Completa tus datos:</strong> Un formulario breve y 100%
+                                   digital.</li>
+                              <li><span>3</span> <strong>Recibe el depósito:</strong> Dinero directo a tu cuenta en 24
+                                   horas.</li>
+                         </ul>
+                    </div>
+               </div>
+          </section>
+
+          <section class="section-info bg-light">
+               <h2>Lo que dicen nuestros clientes</h2>
+               <div class="grid-container">
+                    <div class="calculator-card" style="width: 300px; text-align: left;">
+                         <p>"Increíble la rapidez. Necesitaba pagar una emergencia médica y en la tarde ya tenía el
+                              dinero."</p>
+                         <strong style="color: var(--primary);">- Roberto M.</strong>
+                    </div>
+                    <div class="calculator-card" style="width: 300px; text-align: left;">
+                         <p>"Excelente atención. Todo fue digital y no tuve que ir a ninguna oficina. Muy recomendado."
+                         </p>
+                         <strong style="color: var(--primary);">- Lucía P.</strong>
+                    </div>
+               </div>
+          </section>
+
+          <a class="float" target="_blank" href="https://wa.me/51961874276?Hola%20que%20tal">
+               <i class="fab fa-whatsapp my-float"></i>
+          </a>
+     </main>
+
+     <footer>
+          <div class="footer-content">
+               <div class="footer-section">
+                    <div class="logo">Recupera<span>SOS</span></div>
+                    <p>Soluciones financieras rápidas, seguras y transparentes para tus metas personales.</p>
+               </div>
+               <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                         <li><a href="index.html">Inicio</a></li>
+                         <li><a href="about.html">Quiénes somos</a></li>
+                         <li><a href="contact.html">Contáctanos</a></li>
+                         <li><a href="#">Términos y Condiciones</a></li>
+                    </ul>
+               </div>
+               <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 contacto@recuperasos.com</p>
+                    <p>📞 +51 900 000 000</p>
+               </div>
+          </div>
+          <div class="footer-bottom">
+               &copy; 2026 PrestaFácil | Recupera SOS - Todos los derechos reservados.
+          </div>
+     </footer>
+
+     <script src="script.js"></script>
+</body>
+
+</html>

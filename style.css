@@ -70,7 +70,9 @@ a {
      padding: 30px;
      border-radius: 15px;
      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-     width: 350px;
+     width: 100%;
+     max-width: 350px;
+     box-sizing: border-box;
 }
 
 .input-group {
@@ -574,4 +576,121 @@ footer {
 .obj-item p {
      font-size: 0.9rem;
      color: #666;
+}
+
+/* Media Query para Tablets y Celulares (Menos de 768px) */
+@media (max-width: 768px) {
+     header {
+          padding: 1rem 5%;
+     }
+
+     nav {
+          flex-direction: column;
+          gap: 15px;
+     }
+
+     ul {
+          padding: 0;
+     }
+
+     ul li {
+          margin: 0 10px;
+     }
+
+     .hero {
+          padding: 30px 5%;
+          flex-direction: column;
+          /* Apilamos el contenido */
+          text-align: center;
+     }
+
+     .hero-content {
+          margin-bottom: 30px;
+     }
+
+     .hero-content h1 {
+          font-size: 2.2rem;
+          /* Reducimos el título para que no se corte */
+     }
+
+     .section-info {
+          padding: 40px 5%;
+     }
+
+     .section-info h2 {
+          font-size: 1.8rem;
+     }
+
+     /* Ajuste para que las tarjetas de testimonios no se vean apretadas */
+     .grid-container .calculator-card {
+          width: 100% !important;
+          max-width: 100%;
+     }
+}
+
+/* 3. Media Query para Celulares Pequeños (Menos de 480px) */
+@media (max-width: 480px) {
+     .hero-content h1 {
+          font-size: 1.8rem;
+     }
+
+     .btn-main {
+          font-size: 1rem;
+          padding: 12px;
+     }
+
+     .logo {
+          font-size: 1.2rem;
+     }
+
+     /* Ajuste del botón flotante de WhatsApp para que no estorbe tanto */
+     .float {
+          width: 50px;
+          height: 50px;
+          bottom: 20px;
+          right: 20px;
+          font-size: 25px;
+     }
+
+     .my-float {
+          margin-top: 11px;
+     }
+}
+
+/* Estilo para los números de los pasos */
+.step-number {
+     background: var(--primary);
+     color: white;
+     width: 40px;
+     height: 40px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     border-radius: 50%;
+     font-weight: bold;
+     margin: 0 auto 15px;
+     /* Centrado en la tarjeta */
+     font-size: 1.2rem;
+}
+
+/* Aseguramos que el texto dentro de los pasos esté centrado */
+.obj-item {
+     text-align: center;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     transition: transform 0.3s ease;
+}
+
+.obj-item:hover {
+     transform: translateY(-5px);
+}
+
+/* Responsive: En móviles se apilan automáticamente gracias a obj-grid */
+@media (max-width: 768px) {
+     .obj-grid {
+          grid-template-columns: 1fr;
+          /* Una sola columna en celulares */
+          gap: 15px;
+     }
 }
